@@ -23,4 +23,4 @@ Untuk Paket Update.
 
 ![](https://1.bp.blogspot.com/-ylxxATYE3As/X6utbD1-1NI/AAAAAAAAAf4/VZFlksSHSi8MP1YY8nhOJHwhF6W1DlR8gCLcBGAsYHQ/s385/git%2Blinux5.png)
  
-Yap Ternyata Versi GIT Kita Adalah (2.11.0)
+Yap Ternyata Versi GIT Saya Adalah (2.11.0)
