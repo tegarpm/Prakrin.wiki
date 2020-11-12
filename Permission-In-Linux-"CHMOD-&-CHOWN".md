@@ -20,5 +20,10 @@ Dan RWX memiliki nilai loh! yaitu 7 (R+W+X = 7), r-- = 4, -w- = 2, --x = 1, Untu
 
 7 = rwx
 
+Ingat! buatlah beberapa file terlebih dahulu di folder yang sudah dibuat.
+Contoh saya akan membuat permission untuk beberapa file dengan format -rw-r-xr-x lalu masukkan Command/Perintah : 
+> chmod 655 namafile.txt
+
+Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 
 
