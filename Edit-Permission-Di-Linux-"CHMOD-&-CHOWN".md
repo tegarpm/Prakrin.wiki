@@ -20,62 +20,64 @@ Dan RWX memiliki nilai loh! yaitu 7 (R+W+X = 7), r-- = 4, -w- = 2, --x = 1, Untu
 
 7 = rwx
 
+Sekarang kita akan melakukan edit permission dengan "CHMOD"
+
 Ingat! buatlah beberapa file terlebih dahulu di folder yang sudah dibuat.
-Contoh saya akan membuat permission untuk beberapa file dengan format -rw-r-xr-x (655) lalu masukkan Command/Perintah : 
+1. Contoh saya akan membuat permission untuk beberapa file dengan format -rw-r-xr-x (655) lalu masukkan Command/Perintah : 
 > chmod 655 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-wzT2qksRV7k/X61q9uv5xUI/AAAAAAAAAhg/BPU1vIrh3OscdJLVHsDDnV5efd-h1Zs_QCLcBGAsYHQ/s626/chmod%2Bchown1.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr---wx (543) lalu masukkan Command/Perintah : 
+2. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr---wx (543) lalu masukkan Command/Perintah : 
 > chmod 543 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-I6UixyGotKo/X61q-u315_I/AAAAAAAAAhs/PIZeoABFjLQj_XtlfrU1MCbb9x5To2I0QCLcBGAsYHQ/s613/chmod%2Bchown2.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rw-r-xr-- (654) lalu masukkan Command/Perintah : 
+3. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rw-r-xr-- (654) lalu masukkan Command/Perintah : 
 > chmod 654 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-XQpxx9XhI-g/X61rAVwwYhI/AAAAAAAAAhw/dC4z7hjFbz4V-oOOEnA-ezyUExp6ZktfwCLcBGAsYHQ/s629/chmod%2Bchown3.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rw------- (600) lalu masukkan Command/Perintah : 
+4. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rw------- (600) lalu masukkan Command/Perintah : 
 > chmod 600 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-cVZGL3LX6tk/X61rBC8H1fI/AAAAAAAAAh4/z9V0fKRhVk0DNPeBtR6dO-goYl2_U32uACLcBGAsYHQ/s644/chmod%2Bchown4.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr-x-r-x (555) lalu masukkan Command/Perintah : 
+5. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr-x-r-x (555) lalu masukkan Command/Perintah : 
 > chmod 555 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-ziPTABQ2j9s/X61rBDqZjqI/AAAAAAAAAh0/7XRS4ULVH8glu54HERx_7eK7P1xj4iHYQCLcBGAsYHQ/s629/chmod%2Bchown5.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr-xr-- (554) lalu masukkan Command/Perintah : 
+6. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr-xr-- (554) lalu masukkan Command/Perintah : 
 > chmod 554 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-TMA8jr_gjhY/X61rBe__ptI/AAAAAAAAAh8/kUMScR7p-Zo-j8FpWj42h8EbNEx_jRGHwCLcBGAsYHQ/s669/chmod%2Bchown6.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rwxrwxrwx (777) lalu masukkan Command/Perintah : 
+7. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rwxrwxrwx (777) lalu masukkan Command/Perintah : 
 > chmod 777 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-I-Vciljs4Ho/X61rB_9hNRI/AAAAAAAAAiA/1dQWx8p2wS8ko2hwDz_WuWIah6u50Gu4ACLcBGAsYHQ/s620/chmod%2Bchown7.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-x-wx-wx (533) lalu masukkan Command/Perintah : 
+8. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-x-wx-wx (533) lalu masukkan Command/Perintah : 
 > chmod 533 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-Er0yfm2ctjc/X61rCDK9AyI/AAAAAAAAAiE/Z64KurxePhwyf6tBmYnlgENLwjyDkrq8wCLcBGAsYHQ/s645/chmod%2Bchown8.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-x---r-- (504) lalu masukkan Command/Perintah : 
+9. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-x---r-- (504) lalu masukkan Command/Perintah : 
 > chmod 504 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-02X9TTGMMYQ/X61rClp5L4I/AAAAAAAAAiI/WO3lbTK8-R8g4QkZKc8jHTQokArxrLDAQCLcBGAsYHQ/s629/chmod%2Bchown9.png)
 
-Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rw-r-x--x (651) lalu masukkan Command/Perintah : 
+10. Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rw-r-x--x (651) lalu masukkan Command/Perintah : 
 > chmod 651 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
