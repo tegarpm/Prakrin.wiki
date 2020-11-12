@@ -84,6 +84,12 @@ Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" sete
 ![](https://1.bp.blogspot.com/-I0FapJRVso8/X61q-ZrcJUI/AAAAAAAAAho/bJxwP2zpGto5QHL8PXy752Nw4whNvq3kwCLcBGAsYHQ/s646/chmod%2Bchown10.png)
 
 
+**"CHOWN"**
+Apa itu "CHOWN"? CHOWN Adalah perintah di linux yang bisa mengubah kepemilikan suatu file atau folder ke user lain. Saat kita memiliki file (contoh : laporan_siomay.txt, laporan_siomayy.txt, laporan_siomayyy.txt) dan kita ingin membuat owner dan grup file ini menjadi sesuai dengan yang kalian inginkan, lalu untuk memisahkan nya dengan menggunakan simbol titik dua ( : ).
+
+
+
+
 
 
 
