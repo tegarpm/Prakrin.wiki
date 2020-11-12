@@ -103,6 +103,22 @@ Untuk mengecek sudah berubah atau belum masukkan juga Command/Perintah "ls -lah"
 
 ![](https://1.bp.blogspot.com/-EnZkH39RktY/X616G-WqpaI/AAAAAAAAAik/PiRo62pAcw4UTejyAl5gYd7dmX2YZb2NwCLcBGAsYHQ/s791/chown2.png)
 
+2. Kemudian masukkan Command/Perintah : 
+> su namauserlain
+
+Contoh : 
+> su riyan 
+
+3. Setelah "su" kita masuk ke GNU nano dengan Command/Perintah : 
+> nano namafile.txt 
+
+Contoh : 
+> nano laporan_siomay.txt
+
+![](https://1.bp.blogspot.com/-j_wHrPwwGlA/X619Epmb3qI/AAAAAAAAAi4/FOVkldb9VIA-sIwwpTRl899Y5dlfp1LQACLcBGAsYHQ/s456/chown3.png)
+
+
+
 
 
 
