@@ -27,12 +27,27 @@ Contoh saya akan membuat permission untuk beberapa file dengan format -rw-r-xr-x
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-wzT2qksRV7k/X61q9uv5xUI/AAAAAAAAAhg/BPU1vIrh3OscdJLVHsDDnV5efd-h1Zs_QCLcBGAsYHQ/s626/chmod%2Bchown1.png)
 
-Ingat! buatlah beberapa file terlebih dahulu di folder yang sudah dibuat.
-Contoh saya akan membuat permission untuk beberapa file dengan format -r-xr---wx- (543) lalu masukkan Command/Perintah : 
+Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr---wx (543) lalu masukkan Command/Perintah : 
 > chmod 543 namafile.txt
 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-I6UixyGotKo/X61q-u315_I/AAAAAAAAAhs/PIZeoABFjLQj_XtlfrU1MCbb9x5To2I0QCLcBGAsYHQ/s613/chmod%2Bchown2.png)
+
+Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rw-r-xr-- (654) lalu masukkan Command/Perintah : 
+> chmod 654 namafile.txt
+
+Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
+![](https://1.bp.blogspot.com/-XQpxx9XhI-g/X61rAVwwYhI/AAAAAAAAAhw/dC4z7hjFbz4V-oOOEnA-ezyUExp6ZktfwCLcBGAsYHQ/s629/chmod%2Bchown3.png)
+
+Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -rw------- (600) lalu masukkan Command/Perintah : 
+> chmod 600 namafile.txt
+
+Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
+![](https://1.bp.blogspot.com/-cVZGL3LX6tk/X61rBC8H1fI/AAAAAAAAAh4/z9V0fKRhVk0DNPeBtR6dO-goYl2_U32uACLcBGAsYHQ/s644/chmod%2Bchown4.png)
+
+
+
+
 
 
 
