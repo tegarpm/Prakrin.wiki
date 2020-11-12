@@ -45,6 +45,18 @@ Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format 
 Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
 ![](https://1.bp.blogspot.com/-cVZGL3LX6tk/X61rBC8H1fI/AAAAAAAAAh4/z9V0fKRhVk0DNPeBtR6dO-goYl2_U32uACLcBGAsYHQ/s644/chmod%2Bchown4.png)
 
+Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr-x-r-x (555) lalu masukkan Command/Perintah : 
+> chmod 555 namafile.txt
+
+Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
+![](https://1.bp.blogspot.com/-ziPTABQ2j9s/X61rBDqZjqI/AAAAAAAAAh0/7XRS4ULVH8glu54HERx_7eK7P1xj4iHYQCLcBGAsYHQ/s629/chmod%2Bchown5.png)
+
+Selanjutnya saya akan membuat permission untuk beberapa file lagi dengan format -r-xr-xr-- (554) lalu masukkan Command/Perintah : 
+> chmod 554 namafile.txt
+
+Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" setelah chmod
+![](https://1.bp.blogspot.com/-TMA8jr_gjhY/X61rBe__ptI/AAAAAAAAAh8/kUMScR7p-Zo-j8FpWj42h8EbNEx_jRGHwCLcBGAsYHQ/s669/chmod%2Bchown6.png)
+
 
 
 
