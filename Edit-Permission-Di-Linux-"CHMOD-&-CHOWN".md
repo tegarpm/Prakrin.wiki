@@ -117,6 +117,13 @@ Contoh :
 
 ![](https://1.bp.blogspot.com/-j_wHrPwwGlA/X619Epmb3qI/AAAAAAAAAi4/FOVkldb9VIA-sIwwpTRl899Y5dlfp1LQACLcBGAsYHQ/s456/chown3.png)
 
+4. Saat masuk GNU nano tulislah kata-kata bebas terserah kalian
+
+![](https://1.bp.blogspot.com/-cQPEOpUmy1o/X61-Q9TtpII/AAAAAAAAAjE/JaLyW8KOCnI983uxH5tN23R-uisudIxKgCLcBGAsYHQ/s802/chown4.png)
+
+Setelah dilihat-lihat kok "Error Writing Permission Denied" ya? mengapa bisa terjadi? Hal itu dikarenakan format -rw-r-xr-x (655) yang artinya pemilik bisa membaca dan menulis, tetapi kelompok dan orang lain hanya bisa membaca dan mengeksekusi tapi tidak bisa menulis.
+
+5. Contoh kedua 
 
 
 
