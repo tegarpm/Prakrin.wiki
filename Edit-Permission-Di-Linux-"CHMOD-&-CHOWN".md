@@ -123,7 +123,52 @@ Contoh :
 
 Setelah dilihat-lihat kok "Error Writing Permission Denied" ya? mengapa bisa terjadi? Hal itu dikarenakan format -rw-r-xr-x (655) yang artinya pemilik bisa membaca dan menulis, tetapi kelompok dan orang lain hanya bisa membaca dan mengeksekusi tapi tidak bisa menulis.
 
-5. Contoh kedua 
+Contoh kedua : 
+Untuk langkah-langkahnya sama seperti contoh sebelumnya tetapi kita hanya mengubah user, folder, dan filenya.
+
+1. Sebagai contoh silahkan masuk ke folder yang sudah dibuatkan file sebelumnya lalu masukan Command/Perintah : 
+> cd namafolder
+
+Untuk "CHOWN" masukkan Command/Perintah : 
+
+> chown -R namauserlain:namauserlain /home/useraslidebian/namafolder
+
+Contoh : 
+> chown -R tegar:tegar /home/tegar01/tukang_pancong
+
+Untuk mengecek sudah berubah atau belum masukkan juga Command/Perintah "ls -lah" setelah chown
+
+![](https://1.bp.blogspot.com/-iHoBZgfFL3Y/X62FSZVuyHI/AAAAAAAAAjQ/JduSmfyMvnsBbqYBUQFihqvYcLhdXNGLACLcBGAsYHQ/s801/chown5.png)
+
+2. Kemudian masukkan Command/Perintah : 
+> su namauserlain
+
+Contoh : 
+> su khalid
+
+3. Setelah "su" kita masuk ke GNU nano dengan Command/Perintah : 
+> nano namafile.txt 
+
+Contoh : 
+> nano laporan_pancong.txt
+
+![](https://1.bp.blogspot.com/-A2exa1cNPyI/X62Gl7PL7DI/AAAAAAAAAjc/ed96RoBXVGQ51xe5ddauOXqD-UlLlL5cACLcBGAsYHQ/s474/chown6.png)
+
+Setelah dilihat-lihat kok "Error Reading Permission Denied" ya? mengapa bisa terjadi? Hal itu dikarenakan format -rw-r-x--x (651) yang artinya pemilik bisa membaca dan menulis, kelompok bisa membaca dan mengeksekusi, tetapi orang lain hanya bisa mengeksekusi, tentu orang lain tidak bisa membaca dan menulis.
+
+4. Ingat! untuk pengecekkan file yang tadi digunakan saat masuk GNU nano bisa dengan Command/Perintah : 
+> cat namafile.txt
+
+Dan ternyata tetap "Permission Denied"
+
+![](https://1.bp.blogspot.com/-mCeetHp1kPc/X62JU6fyLqI/AAAAAAAAAjo/FZflOwIw0iYRrc9iyjeCGhSfz_tQHjM-QCLcBGAsYHQ/s359/chown7.png)
+
+
+
+
+
+
+
 
 
 
