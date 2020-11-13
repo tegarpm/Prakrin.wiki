@@ -85,6 +85,7 @@ Untuk mengecek sudah berubah atau belum, gunakan Command/Perintah "ls -lah" sete
 
 
 **"CHOWN"**
+
 Apa itu "CHOWN"? CHOWN Adalah perintah di linux yang bisa mengubah kepemilikan suatu file atau folder ke user lain. Saat kita memiliki file (contoh : laporan_siomay.txt, laporan_siomayy.txt, laporan_siomayyy.txt) dan kita ingin membuat owner dan grup file ini menjadi sesuai dengan yang kalian inginkan, lalu untuk memisahkan nya dengan menggunakan simbol titik dua ( : ).
 
 1. Sebagai contoh silahkan masuk ke folder yang sudah dibuatkan file sebelumnya lalu masukan Command/Perintah : 
@@ -153,6 +154,9 @@ Contoh :
 > nano laporan_pancong.txt
 
 ![](https://1.bp.blogspot.com/-A2exa1cNPyI/X62Gl7PL7DI/AAAAAAAAAjc/ed96RoBXVGQ51xe5ddauOXqD-UlLlL5cACLcBGAsYHQ/s474/chown6.png)
+
+4. Saat masuk GNU nano tulislah kata-kata bebas terserah kalian
+![](https://1.bp.blogspot.com/-t06Sj5ILbVI/X637kgYHfVI/AAAAAAAAAkA/LH6x_FauV_Inpph-9Yq_ZstP6iMw7cRzgCLcBGAsYHQ/s800/chown8.png)
 
 Setelah dilihat-lihat kok "Error Reading Permission Denied" ya? mengapa bisa terjadi? Hal itu dikarenakan format -rw-r-x--x (651) yang artinya pemilik bisa membaca dan menulis, kelompok bisa membaca dan mengeksekusi, tetapi orang lain hanya bisa mengeksekusi, tentu orang lain tidak bisa membaca dan menulis.
 
