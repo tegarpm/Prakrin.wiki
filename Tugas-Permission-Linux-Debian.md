@@ -41,6 +41,18 @@ Lets Start...
 
 ![](https://1.bp.blogspot.com/-TVkuRwQHXXo/X7TRxOvN4gI/AAAAAAAAAlg/1ZqkUNbIhzIe2_cBjXH_wZK_lW6wURaJgCLcBGAsYHQ/s647/permission%2B7.png)
 
+11. Melakukan pengecheckan user
+
+* Masukkan Command/Perintah : su nama user.
+* Lalu masukkan nano namafile (nano : command line text editor).
+
+![](https://1.bp.blogspot.com/-48q-8iFISUk/X7TRxTkWuVI/AAAAAAAAAlk/9QhSumfXOT4z9wonfYVNNe7qpqZPwulKQCLcBGAsYHQ/s559/permission%2B8.png)
+
+12. Jika terdapat kata unwritable, berarti user dua tidak memiliki akses untuk menulis, keculi user root memberi akses kepada user dua untuk menulis.
+
+![](https://1.bp.blogspot.com/-Q5NER1Ca4FI/X7TRxvO6R0I/AAAAAAAAAlo/hG9SDR1efW8ESS3HGQiKPQlunKT1VhexgCLcBGAsYHQ/s801/permission%2B9.png)
+
+
 
 
 
