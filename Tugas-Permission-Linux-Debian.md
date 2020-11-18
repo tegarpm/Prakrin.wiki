@@ -19,6 +19,18 @@ Lets Start...
 
 ![](https://1.bp.blogspot.com/-CsJLZX9PA_0/X7TRvYFfUOI/AAAAAAAAAlM/-CMB8Y3JB_MoQX--m0avJogPsGS1tzzTQCLcBGAsYHQ/s722/permission%2B2.png)
 
+5. Selanjutnya melihat daftar group dan user menggunakan Command/Perintah : "cat /etc/group".
+
+![](https://1.bp.blogspot.com/-UkV_mX_R51E/X7TRvoBHppI/AAAAAAAAAlQ/AONuOU3PKDwyyAyoKaUSJOWQxJ0M6TuiACLcBGAsYHQ/s392/permission%2B3.png)
+
+![](https://1.bp.blogspot.com/-1F9_iSyncSI/X7TRwetSZhI/AAAAAAAAAlU/BlaJx6mPtIEoOsYFDliMi5W3GyH7nNhfACLcBGAsYHQ/s473/permission%2B4.png)
+
+6. Setelah itu, membuat 5 file dalam folder tersebut dengan menggunakan Command/Perintah : "touch".
+
+7. Lalu lihat hasilnya dengan Command/Perintah : "ls".
+
+![](https://1.bp.blogspot.com/-f-IA1TRCHbo/X7TRwR79vXI/AAAAAAAAAlY/vuu0f2RTR1Quhsq7kPs3x9EjUOidgOTkQCLcBGAsYHQ/s535/permission%2B5.png)
+
 
 
 
