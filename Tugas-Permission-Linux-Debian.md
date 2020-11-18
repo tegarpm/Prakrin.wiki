@@ -31,6 +31,22 @@ Lets Start...
 
 ![](https://1.bp.blogspot.com/-f-IA1TRCHbo/X7TRwR79vXI/AAAAAAAAAlY/vuu0f2RTR1Quhsq7kPs3x9EjUOidgOTkQCLcBGAsYHQ/s535/permission%2B5.png)
 
+8. Lalu ubah permission file sebelumnya menggunakan Command/Perintah "chmod u+w namafile".
+
+9. Kemudian check dengan menggunakan Command/Perintah : "ls -lah".
+
+![](https://1.bp.blogspot.com/--kMEQPddqW0/X7TRwtm6JYI/AAAAAAAAAlc/Je-Mdql61rcOZpuHXpGgnMpKzANWUyC6QCLcBGAsYHQ/s566/permission%2B6.png)
+
+10. Lalu mengubah kepemilikan file/folder ke user lain dengan Command/Perintah : "chown" dan check dengan Command/Perintah : "ls -lah".
+
+![](https://1.bp.blogspot.com/-TVkuRwQHXXo/X7TRxOvN4gI/AAAAAAAAAlg/1ZqkUNbIhzIe2_cBjXH_wZK_lW6wURaJgCLcBGAsYHQ/s647/permission%2B7.png)
+
+
+
+
+
+
+
 
 
 
