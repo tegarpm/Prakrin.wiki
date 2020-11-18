@@ -52,6 +52,30 @@ Lets Start...
 
 ![](https://1.bp.blogspot.com/-Q5NER1Ca4FI/X7TRxvO6R0I/AAAAAAAAAlo/hG9SDR1efW8ESS3HGQiKPQlunKT1VhexgCLcBGAsYHQ/s801/permission%2B9.png)
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+**Divisi 2**
+1. Membuat user terlebih dahulu menggunakan Command/Perintah : "useradd" 
+
+![](https://1.bp.blogspot.com/-f2UX1LIzRDY/X7TRrW5H5qI/AAAAAAAAAkg/uATZd7VXBBotxzas3W7ZFIVKqLwmNHaVwCLcBGAsYHQ/s366/permission%2B10.png)
+
+2. Membuat folder/direktory menggunakan Command/Perintah : "mkdir"
+
+3. Lalu membuat group dengan Command/Perintah : "groupadd"
+
+4. Setelah itu, daftarkan folder tersebut sebagai home direktory dari user yang telah dibuat dengan Command/Perintah : "usermod -a nama user -d nama folder -G nama group".
+
+![](https://1.bp.blogspot.com/-MRa3n1q4Ntg/X7TRsVZzTKI/AAAAAAAAAko/5wKbZK_5h8IX1_bu80YPIEKmHMWM-bocwCLcBGAsYHQ/s551/permission%2B11.png)
+
+5. Selanjutnya melihat daftar group dan user menggunakan Command/Perintah : "cat /etc/group".
+
+![](https://1.bp.blogspot.com/--q96FFU1Rjg/X7TRtJ_RNvI/AAAAAAAAAks/FAiCluXNSSU825Bfcwx83sNPywxa-hTOgCLcBGAsYHQ/s393/permission%2B12.png)
+
+![](https://1.bp.blogspot.com/-WTNIVl99gZY/X7TRtDCP_5I/AAAAAAAAAkw/zbSPnrXI57wSbLAviaP6hyq3mj2Kuse2ACLcBGAsYHQ/s268/permission%2B13.png)
+
+
+
+
 
 
 
