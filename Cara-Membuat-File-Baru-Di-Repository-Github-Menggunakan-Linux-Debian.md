@@ -54,7 +54,30 @@ Ingat juga untuk memperhatikan tanda kutip (")
 ![](https://1.bp.blogspot.com/-19gtpNuRbXE/X7fm0tys1CI/AAAAAAAAAnA/GOGE6UocwikZVJZZtPufuIq4u6JwDrQ0ACLcBGAsYHQ/s1053/ssan%2B9.png)
 
 8. Selanjutnya supaya user bisa menghubungkan reposiroty local ke remote server menggunakan Command/Perintah "git remote add origin", contoh : 
-> git remote add origin
+> git remote add origin masukkanlinkgithubkaliandaricode
+
+> git remote add origin https://github.com/tegarpm/Prakrin.git
 
 ![](https://1.bp.blogspot.com/-ULU5XlZEv1g/X7fmx4IPihI/AAAAAAAAAmY/5DkBp6UNhOoNAeSSfgavH81iP7ekVk_XACLcBGAsYHQ/s1334/ssan%2B10.png)
+
+9. Selanjutnya menampilkan repository yang sedang di konfigurasi dengan Command/Perintah "git remote -v", contoh : 
+> git remote -v
+
+![](https://1.bp.blogspot.com/-rbOoyUday18/X7fmxu1f0lI/AAAAAAAAAmU/Hm3ISiS9uDwtQgElbmMgu1KCs3_4baSUQCLcBGAsYHQ/s732/ssan%2B11.png)
+
+10. Selanjutnya menggunakan Command/Perintah "git commit -m "tambahkanketerangannya" ", untuk melakukan commit perubahan ke head. Ingat, bahwa perubahan apapun yang di commit tidak akan langsung ke remote repository. Contoh : 
+> git commit -m "testing prakrin"
+
+Ingat juga untuk memperhatikan tanda kutip (")
+
+![](https://1.bp.blogspot.com/-t2fv947nZMU/X7fmyc1DBtI/AAAAAAAAAmc/AMdyQ4na5akWuXqGZEx2vutFHxNrLwObACLcBGAsYHQ/s941/ssan%2B12.png)
+
+11. Selanjutnya supaya push mengirimkan perubahan ke master branch dari remote repository yang berhubungan dengan direktori kerja kalian, gunakan Command/Perintah "git push'. Contoh : 
+> git push origin master 
+
+* Masukkan username github
+* Masukkan password akun github
+
+![](https://1.bp.blogspot.com/-6pFqTlv4Pgo/X7fmy7sr4sI/AAAAAAAAAmg/n5VRIOCYZA00g-corDOXWtv-pQ3MKKNyACLcBGAsYHQ/s887/ssan%2B13.png)
+
 
