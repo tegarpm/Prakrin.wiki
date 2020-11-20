@@ -40,5 +40,21 @@ Ingat juga untuk memperhatikan tanda titik (.)
 
 ![](https://1.bp.blogspot.com/-2KkQlayF07k/X7fmzyMwSmI/AAAAAAAAAm0/PpZBm1i7Q4s4gGz_mRNMyEpV06A5OvL4ACLcBGAsYHQ/s640/ssan%2B6.png)
 
+7. Selanjutnya mengatur konfigurasi sesuai keinginan pengguna, seperti menggunakan email, username, algoritma untuk diff, format file, dll dengan menggunakan Command/Perintah "git config --global user.email/username/format file dll". Contoh : 
+> git config --global user.email "tegarputramujian500@gmail.com"
 
+Ingat juga untuk memperhatikan tanda kutip (")
+
+![](https://1.bp.blogspot.com/-D6ZCdoGr4PM/X7fm0h2CY8I/AAAAAAAAAm8/CaZAoA3RCcUJGeUJ1SXd1K3xlBPzSYTqgCLcBGAsYHQ/s1355/ssan%2B8.png)
+
+> git config --global user.name "tegarpm"
+
+Ingat juga untuk memperhatikan tanda kutip (")
+
+![](https://1.bp.blogspot.com/-19gtpNuRbXE/X7fm0tys1CI/AAAAAAAAAnA/GOGE6UocwikZVJZZtPufuIq4u6JwDrQ0ACLcBGAsYHQ/s1053/ssan%2B9.png)
+
+8. Selanjutnya supaya user bisa menghubungkan reposiroty local ke remote server menggunakan Command/Perintah "git remote add origin", contoh : 
+> git remote add origin
+
+![](https://1.bp.blogspot.com/-ULU5XlZEv1g/X7fmx4IPihI/AAAAAAAAAmY/5DkBp6UNhOoNAeSSfgavH81iP7ekVk_XACLcBGAsYHQ/s1334/ssan%2B10.png)
 
