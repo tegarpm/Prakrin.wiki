@@ -80,4 +80,10 @@ Ingat juga untuk memperhatikan tanda kutip (")
 
 ![](https://1.bp.blogspot.com/-6pFqTlv4Pgo/X7fmy7sr4sI/AAAAAAAAAmg/n5VRIOCYZA00g-corDOXWtv-pQ3MKKNyACLcBGAsYHQ/s887/ssan%2B13.png)
 
+12. Yap membuat file baru di repository github sudah selesai, selanjutnya bukalah github pada desktop kalian jika pada "Branch" telah terdapat file yang dibuat tadi maka membuat file baru di repository github telah berhasil.
 
+![](https://1.bp.blogspot.com/-gp4z9a4VL7E/X7f1sn8S_RI/AAAAAAAAAnk/oWcHnNi3ZdoJjFUgQLWIPnRBF6MB-U_GQCLcBGAsYHQ/s1896/ssan%2Bgit%2Btegar%2B2.png)
+
+13. Saat pengecekan.
+
+![](https://1.bp.blogspot.com/-qkzxCp47ulA/X7f2jqloTvI/AAAAAAAAAnw/xGTqEb7DlCwrstFEH231_iyvVvUsna72gCLcBGAsYHQ/s1897/ssan%2Bgit%2Btegar%2B3.png)
