@@ -29,7 +29,7 @@ Apache adalah salah satu jenis web server yang dapat dijalankan di berbagai sist
 
 ![](https://1.bp.blogspot.com/-vrCCPzWGTx0/X7uoZI5DRjI/AAAAAAAAAoY/9TiJk1tVuOwz-VMFnurdXZqhglSWBcGyQCLcBGAsYHQ/s756/ssan%2Binstal%2B2.png)
 
-Menunggu proses penginstalan sampai selesai
+Menunggu proses penginstalan sampai selesai.
 
 ![](https://1.bp.blogspot.com/-8yE5ksa7W6U/X7uoZdf7GTI/AAAAAAAAAog/-CrMcXrpU3UaRaZFvMrBKFXdxmoTX7kTQCLcBGAsYHQ/s754/ssan%2Binstal%2B3.png)
 
@@ -37,6 +37,51 @@ Menunggu proses penginstalan sampai selesai
 > systemctl status apache2
 
 ![](https://1.bp.blogspot.com/-hG2WKUEoYhc/X7uoZTZXTJI/AAAAAAAAAoc/OvHARMmHKMEUluCfL5Z9xeUL8FjMfvRzACLcBGAsYHQ/s755/ssan%2Binstal%2B4.png)
+
+4. Selanjutnya untuk memverifikasi apakah semuanya berfungsi dengan benar, buka browser lalu masukkan IP Server kalian dan jika benar akan ada tampilan "Apache2 Debian Default Page".
+
+![](https://1.bp.blogspot.com/-Cdev226Lqb8/X7uoa0XgkyI/AAAAAAAAAos/mLqE1hkpzJIbiy-RocpJm9EYdWhdL7MqQCLcBGAsYHQ/s1613/ssan%2Binstal%2B5.png)
+
+5. Selanjutnya masuk kedalam folder Apache dengan Command/Perintah : 
+> cd /etc/apache2
+
+Lalu masukkan Command/Perintah "ls -lah" untuk mengecek isi keseluruhan.
+
+![](https://1.bp.blogspot.com/-u9_KQHKFQLo/X7uoa4NY0SI/AAAAAAAAAoo/PD3tGzsLF8IXaSTM5EVSFFb4rUbeXzciACLcBGAsYHQ/s468/ssan%2Binstal%2B6.png)
+
+6. Masuk kedalam salah satu folder Apache dengan Command/Perintah "cd namafolder", contoh : 
+> cd sites-available
+
+Lalu masukkan Command/Perintah "ls -lah" untuk mengecek.
+
+![](https://1.bp.blogspot.com/-B-dl3oRC7xQ/X7uoa3ABwZI/AAAAAAAAAok/lq5cXByNLUI8HH2kk-47e6GuqTopnmQHQCLcBGAsYHQ/s463/ssan%2Binstal%2B7.png)
+
+7. Masukkan Command/Perintah "less 000-default.conf" untuk menampilkan konten file atau output dari sebuah perintah ke halaman.
+> less 000-default.conf
+
+![](https://1.bp.blogspot.com/-wHjLFL09Npc/X7uobg3oglI/AAAAAAAAAow/OObU6IxX2mYzvh2eqWP2xv3sLAacDdtCQCLcBGAsYHQ/s659/ssan%2Binstal%2B8.png)
+
+8. Masukkan Command/Perintah "less default-ssl.conf" untuk menampilkan konten file atau output dari sebuah perintah ke halaman.
+> less default-ssl.conf
+
+![](https://1.bp.blogspot.com/-rQlveB0vjB8/X7uocAuXyYI/AAAAAAAAAo0/daRQ_w8DxDsPIp6uXu31cJkQglzcXuazgCLcBGAsYHQ/s569/ssan%2Binstal%2B9.png)
+![](https://1.bp.blogspot.com/-S1oJBFPlhTw/X7uoXAi5-eI/AAAAAAAAAoM/WSOgao11qBkz2FzA5wL0COCOlXbFFS48wCLcBGAsYHQ/s695/ssan%2Binstal%2B10.png)
+
+9. Kemudian keluar dari folder sites-available dengan Command/Perintah "cd ..", lalu masuk kedalam folder sites-enabled.
+> cd ..
+> cd sites-enabled
+
+![](https://1.bp.blogspot.com/-yI-c26tBtEs/X7uoXMLBg2I/AAAAAAAAAoE/PhMTmE3DWbEdHTE-Q0XjwQbQ6h3lvTPYwCLcBGAsYHQ/s465/ssan%2Binstal%2B11.png)
+![](https://1.bp.blogspot.com/-89JafumrWWo/X7uoYdVV8yI/AAAAAAAAAoQ/xBIrDEgq5us7wxoGHKBqIZLnNesNFEaqgCLcBGAsYHQ/s756/ssan%2Binstal%2B12.png)
+
+10. Masukkan Command/Perintah "cat 000-default.conf" untuk melihat isi file.
+> cat 000-default.conf 
+
+![](https://1.bp.blogspot.com/-bZRlyrUnePY/X7uoYkaTmoI/AAAAAAAAAoU/c-reGPQNI6w7ZECK_lijvjFcj-QjcNGNACLcBGAsYHQ/s663/ssan%2Binstal%2B13.png)
+
+
+
+
 
 
 
