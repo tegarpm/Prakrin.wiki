@@ -15,6 +15,7 @@
 > mkdir -p /var/www/tgrpm.com/public_html
 
 Maaf nama folder salah screenshot
+
 ![](https://1.bp.blogspot.com/-BD1EI1Qi9Vs/X8CRKcxIzII/AAAAAAAAAqA/OuIkaQN-avEuWEkSQrVp05jqtgtY6C7pgCLcBGAsYHQ/s605/3.png)
 
 4. Lalu ubah hak akses /var/www/ menjadi "chmod -R 755" : 
@@ -27,6 +28,27 @@ Maaf nama folder salah screenshot
 
 ![](https://1.bp.blogspot.com/-smlK9F4AtRs/X8CRK0XX4WI/AAAAAAAAAqI/dNek2XHW4WAy_y1EwMEfZ8nX3QCwVUCrACLcBGAsYHQ/s530/5.png)
 
-6. 
+6. Selanjutnya membuat file di folder tersebut dengan Command/Perintah : 
+> touch index.html
 
-![](https://1.bp.blogspot.com/-kaRdrwDxN9Y/X8CRK6hTAlI/AAAAAAAAAqE/8vtytcCGqGkqUhNUDtDREc4nFyjuMwmbgCLcBGAsYHQ/s452/4.png)
+![](https://1.bp.blogspot.com/-b7nHFG2wgOM/X8CRLP0dUBI/AAAAAAAAAqM/IwQmKrE67dsBerfXVlY-kWjUiYFlciBlACLcBGAsYHQ/s530/6.png)
+
+7. Setelah membuat filenya masuklah kedalam file tersebut dengan Command/Perintah "nano" : 
+> nano index.html
+
+![](https://1.bp.blogspot.com/-Q3HvB1Uvr6s/X8CRLqXAXcI/AAAAAAAAAqQ/ZAhMtKqIDmIVr4xPfJUhYIQKGuO4s4dHwCLcBGAsYHQ/s521/7.png)
+
+8. Setelah masuk, gunakan tag html untuk membuat teks dengan "(<)h1(>) teks (<)/h1(>)", contoh : 
+> (<)h1(>) Yahawin (<)/h1(>)
+
+![](https://1.bp.blogspot.com/-eaz3jr60FgI/X8CRNmI1oDI/AAAAAAAAAq0/O8Nlj14C1rMsVzh4HIfqsCejBmIJ4anWACLcBGAsYHQ/s796/yahawin%2Bindex.png)
+
+9. Selanjutnya berganti folder, pertama tama kita keluar dengan Command/Perintah "cd .." : 
+> cd ..
+
+![](https://1.bp.blogspot.com/-OgtjoXKxAuA/X8CRL7DZ4dI/AAAAAAAAAqU/wkU5YJlOPCYDmQWxnTUoxUxPLdZpDUl0gCLcBGAsYHQ/s436/8.png)
+
+10. 
+
+
+
