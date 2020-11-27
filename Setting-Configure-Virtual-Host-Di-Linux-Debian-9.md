@@ -104,7 +104,19 @@ Saat masuk ubah seperti apa yang saya buat dan meng-savenya, untuk sebelah kiri 
 
 ![](https://1.bp.blogspot.com/-sDenkU3UoR0/X8CrVZzBZfI/AAAAAAAAAuI/mj0xEUISkVgGwL1lTQhWTKHfsEuAn2JyQCLcBGAsYHQ/s802/tgrpm%2Bnano.png)
 
-20. 
+20. Sebelum "a2ensite" saya ingin melihat terlebih dahulu apakah port 80 sudah berjalan atau belum dengan Command/Perintah : 
+> netstat -tlpn
+
+![](https://1.bp.blogspot.com/-KTd_WZnVyjI/X8CoJpEgRHI/AAAAAAAAAtM/QRb8-Pd_j40Vb1Y1wKwcTeXELzDZmk5agCLcBGAsYHQ/s1242/netstat%2B-tlpn.png)
+
+21. Ok, selanjutnya masukkan Command/Perintah "a2ensite namafile.conf", contoh : 
+> a2ensite tpm.com.conf
+
+> a2ensite tgrpm.com.conf 
+
+![](https://1.bp.blogspot.com/-9oj1dP9lmNc/X8CoE2cemqI/AAAAAAAAAsU/P9w7Nm6qk_Q07rbCshepGDFx3cJhEh33wCLcBGAsYHQ/s585/17.png)
+
+
 
 
 
