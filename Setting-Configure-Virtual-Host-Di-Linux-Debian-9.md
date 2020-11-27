@@ -68,7 +68,23 @@ Maaf nama folder salah screenshot
 
 > cd sites-available
 
-![](https://www.blogger.com/u/1/blog/post/edit/4859770569015713345/5714428569817778173#)
+Untuk index.html itu salah penempatan ya! 
+
+![](https://1.bp.blogspot.com/-9vEsgxuwiG8/X8Cm3K4pzCI/AAAAAAAAAr0/cxvuGvGy-4MWKJqP1Ua2mRjkzsqsIONewCLcBGAsYHQ/s612/11.png)
+
+14. Setelah itu menyalin file 000-default.conf ke file kita dengan Command/Perintah "cp 000-default.conf namafile", contoh : 
+> cp 000-default.conf tpm.com.conf
+
+> cp 000-default.conf tgrpm.com.conf
+
+![](https://1.bp.blogspot.com/-lMHnWrdWmKA/X8CoD5sfqJI/AAAAAAAAAsM/0ZzhxUHJGKoKQIUmIKYHAz2n8F3brg-QwCLcBGAsYHQ/s672/12.png)
+
+15. Sebelum masuk ke "nano namafile" saya melakukan "ifconfig" terlebih dahulu untuk mengecek ip addressnya.
+> ifconfig
+
+![](https://1.bp.blogspot.com/-tAmK8-Amtig/X8CoJBeDiBI/AAAAAAAAAtE/PeLY0g8X_Kkr8Cn5gPYy6pAWwQJmVlpzwCLcBGAsYHQ/s976/ifconfig.png)
+
+16. 
 
 
 
