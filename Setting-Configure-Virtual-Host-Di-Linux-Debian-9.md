@@ -116,6 +116,20 @@ Saat masuk ubah seperti apa yang saya buat dan meng-savenya, untuk sebelah kiri 
 
 ![](https://1.bp.blogspot.com/-9oj1dP9lmNc/X8CoE2cemqI/AAAAAAAAAsU/P9w7Nm6qk_Q07rbCshepGDFx3cJhEh33wCLcBGAsYHQ/s585/17.png)
 
+22. Selanjutnya memasukkan ip address dan nama domainnya seperti yang saya buat dengan Command/Perintah : 
+> nano /etc/hosts
+
+![](https://1.bp.blogspot.com/-nluvnfFiqZI/X8CoJdzguyI/AAAAAAAAAtI/-_WE_685D50K5u82g5T1gVnsEtf1vI5sQCLcBGAsYHQ/s1280/nano%2Betc%2Bhosts.png)
+
+23. Lalu muat ulang apache2 dengan Command/Perintah : 
+> systemctl reload apache2
+
+![](https://1.bp.blogspot.com/-SalRKdWJtRI/X8CoGDHk_nI/AAAAAAAAAsg/mwYrJf89TjEGA9uubSomwoLmasDfeCqaQCLcBGAsYHQ/s598/19.png)
+
+
+
+
+
 
 
 
