@@ -48,7 +48,22 @@ Maaf nama folder salah screenshot
 
 ![](https://1.bp.blogspot.com/-OgtjoXKxAuA/X8CRL7DZ4dI/AAAAAAAAAqU/wkU5YJlOPCYDmQWxnTUoxUxPLdZpDUl0gCLcBGAsYHQ/s436/8.png)
 
-10. 
+10. Setelah keluar kita masuk ke folder lain yang sudah dibuat tadi dengan "cd", contoh : 
+> cd tgrpm.com
+
+![](https://1.bp.blogspot.com/-R92Jo-xyD1g/X8CRMJTDfGI/AAAAAAAAAqY/gwowjIvcD2M5zmefwNQ7RQwGOIF9GaSywCLcBGAsYHQ/s429/9.png)
+
+11. Lalu masuk kedalam file yang sudah dibuat sebelumnya dengan Command/Perintah : 
+> nano index.html
+
+![](https://1.bp.blogspot.com/-b_-pJBxwEa8/X8Cchp5bRoI/AAAAAAAAAro/E7i0BlNuq2kd1g8bvgThClk0zt3HIkFIgCLcBGAsYHQ/s539/new.png)
+
+12. Setelah masuk, gunakan tag html untuk membuat teks dengan "(<)h1(>) teks (<)/h1(>)", contoh : 
+> (<)h1(>) Yahalose (<)/h1(>)
+
+![](https://1.bp.blogspot.com/-4n8Dwf7Xa6Y/X8CRHXnVrKI/AAAAAAAAApc/h_pTFmeEAD8c7Ogggezfa5X9bZay_7MhwCLcBGAsYHQ/s801/10.png)
+
+
 
 
 
