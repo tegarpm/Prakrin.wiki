@@ -38,7 +38,7 @@ Maaf nama folder salah screenshot
 
 ![](https://1.bp.blogspot.com/-Q3HvB1Uvr6s/X8CRLqXAXcI/AAAAAAAAAqQ/ZAhMtKqIDmIVr4xPfJUhYIQKGuO4s4dHwCLcBGAsYHQ/s521/7.png)
 
-8. Setelah masuk, gunakan tag html untuk membuat teks dengan "(<)h1(>) teks (<)/h1(>)", contoh : 
+8. Setelah masuk, gunakan tag html untuk membuat teks dengan "(<)h1(>) teks (<)/h1(>)" dan meng-savenya, contoh : 
 > (<)h1(>) Yahawin (<)/h1(>)
 
 ![](https://1.bp.blogspot.com/-eaz3jr60FgI/X8CRNmI1oDI/AAAAAAAAAq0/O8Nlj14C1rMsVzh4HIfqsCejBmIJ4anWACLcBGAsYHQ/s796/yahawin%2Bindex.png)
@@ -58,10 +58,17 @@ Maaf nama folder salah screenshot
 
 ![](https://1.bp.blogspot.com/-b_-pJBxwEa8/X8Cchp5bRoI/AAAAAAAAAro/E7i0BlNuq2kd1g8bvgThClk0zt3HIkFIgCLcBGAsYHQ/s539/new.png)
 
-12. Setelah masuk, gunakan tag html untuk membuat teks dengan "(<)h1(>) teks (<)/h1(>)", contoh : 
+12. Setelah masuk, gunakan tag html untuk membuat teks dengan "(<)h1(>) teks (<)/h1(>)" dan meng-savenya, contoh : 
 > (<)h1(>) Yahalose (<)/h1(>)
 
 ![](https://1.bp.blogspot.com/-4n8Dwf7Xa6Y/X8CRHXnVrKI/AAAAAAAAApc/h_pTFmeEAD8c7Ogggezfa5X9bZay_7MhwCLcBGAsYHQ/s801/10.png)
+
+13. Selanjutnya masuk kedalam folder dengan Command/Perintah "cd" : 
+> cd /etc/apache2
+
+> cd sites-available
+
+![](https://www.blogger.com/u/1/blog/post/edit/4859770569015713345/5714428569817778173#)
 
 
 
