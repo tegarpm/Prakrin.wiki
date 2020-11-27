@@ -126,6 +126,37 @@ Saat masuk ubah seperti apa yang saya buat dan meng-savenya, untuk sebelah kiri 
 
 ![](https://1.bp.blogspot.com/-SalRKdWJtRI/X8CoGDHk_nI/AAAAAAAAAsg/mwYrJf89TjEGA9uubSomwoLmasDfeCqaQCLcBGAsYHQ/s598/19.png)
 
+### Pengetesan dengan Lynx
+
+1. Masuklah kedalam lynx kalian dengan Command/Perintah "lynx namadomain", contoh : 
+> lynx tpm.com 
+
+Untuk keluar tekan "q" lalu "y"
+
+![](https://1.bp.blogspot.com/-m0Dx2RA-iHQ/X8C0NOgWLCI/AAAAAAAAAuc/dbrJOTOh0Z865UeJ7GMdpn5FmHDZqyakgCLcBGAsYHQ/s505/lynx%2Btpm.png)
+
+![](https://1.bp.blogspot.com/-CRiAO2puSZ0/X8CoLFGfIQI/AAAAAAAAAtk/wQNrqK_DrKcH0eqsz-Hts0LfhC76XtYmgCLcBGAsYHQ/s1281/yahawin.png)
+
+2. Masuk kedalam lynx lain Command/Perintah "lynx namadomain", contoh : 
+> lynx tgrpm.com
+
+Untuk keluar tekan "q" lalu "y"
+
+![](https://1.bp.blogspot.com/-Uf3XnthiEqc/X8C0NCeEleI/AAAAAAAAAug/1FqyUToKTTkeH98REKPxKWDxD5ltw0iZgCLcBGAsYHQ/s517/lynx%2Btgrpm.png)
+
+![](https://1.bp.blogspot.com/--iZ1YMTz_A8/X8CoKxWLAgI/AAAAAAAAAtc/_iflEhDGRHgoXAZLkZhrH1kLgdETGwViQCLcBGAsYHQ/s1280/yahalose.png)
+
+### Pengetesan Dengan Ip Address 
+1. Ke Browser dan masukkan ip address yang digunakan untuk domain name tadi : 
+> 192.168.43.15
+
+![](https://1.bp.blogspot.com/-NIj1wT7Wg9E/X8CoKdczXVI/AAAAAAAAAtY/If2vs4YnLdsSFiGWAYEGg1iO9BIUe4eUwCLcBGAsYHQ/s1919/tes%2Bip.png)
+
+2. Ke Browser dan masukkan ip address lain yang digunakan untuk domain name tadi : 
+> 192.168.43.39 
+
+![](https://1.bp.blogspot.com/-4jaJ2eZ07wA/X8CoKANEcyI/AAAAAAAAAtU/7lwz5tWqazEKuRo0R7EHK3AbIa_ApYIeACLcBGAsYHQ/s1919/tes%2Bip%2B2.png)
+
 
 
 
