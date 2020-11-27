@@ -84,7 +84,20 @@ Untuk index.html itu salah penempatan ya!
 
 ![](https://1.bp.blogspot.com/-tAmK8-Amtig/X8CoJBeDiBI/AAAAAAAAAtE/PeLY0g8X_Kkr8Cn5gPYy6pAWwQJmVlpzwCLcBGAsYHQ/s976/ifconfig.png)
 
-16. 
+16. Setelah mengecek ip address barulah kita masuk ke file yang di copy tadi dengan Command/Perintah "nano namafile".
+> nano tpm.com.conf
+
+![](https://1.bp.blogspot.com/-EZzAxeQBHx4/X8CoE4SzOuI/AAAAAAAAAsQ/yuzSOkmRiTIg069xq81LU7WdaI5Dgc6_gCLcBGAsYHQ/s542/13.png)
+
+17. Ok kita sudah masuk dan melakukan apa yang seperti saya buat dan meng-savenya, untuk sebelah kiri port 80 didapat dari "ifconfig" tadi enp0s3.
+![](https://1.bp.blogspot.com/-eFa4gpqLPeY/X8CrcJLLnhI/AAAAAAAAAuM/zaUQcabP0wYWtSpDFi9VETZ5Tm_LLb7-ACLcBGAsYHQ/s802/tpm%2Bnano.png)
+
+18. Selanjutnya mengcopy file tadi ke file yang berbeda dengan "cp", contoh 
+> cp tpm.com.conf tgrpm.com.conf 
+
+![](https://1.bp.blogspot.com/-f6cLf0IjPp0/X8CoEzufcjI/AAAAAAAAAsY/rBTfN7K2eNEmTqk_c7Pmps24-BSNysxAACLcBGAsYHQ/s643/15.png)
+
+19. 
 
 
 
