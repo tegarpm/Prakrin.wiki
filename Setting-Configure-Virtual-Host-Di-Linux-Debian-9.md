@@ -1,1 +1,32 @@
-Yuhuu
+**Lets Start!**
+
+1. Untuk pilihan adapter 1 dan 2 saya menggunakan "Bridge Adapter"
+
+![](https://1.bp.blogspot.com/--c3Tn_pAcqg/X8CRHaqCbaI/AAAAAAAAApg/csvL4hBdFiga2jk-_j7NvmwS5KTT3ZQCwCLcBGAsYHQ/s1358/1.png) 
+
+2. Login dan melakukan install lynx dengan Command/Perintah : 
+> apt install lynx
+
+![](https://1.bp.blogspot.com/-ZeXGU5dABvY/X8CSaDv1m2I/AAAAAAAAArc/dEgu1_VsFyQL8zmgFYlB8WN61M5TDlwBgCLcBGAsYHQ/s647/Screenshot_1.png)
+
+3. Selanjutnya membuat folder dengan Command/Perintah "mkdir -p /var/www/namafolder/public_html", contoh : 
+> mkdir -p /var/www/tpm.com/public_html <-- * Ini folder baru
+
+> mkdir -p /var/www/tgrpm.com/public_html
+
+Maaf nama folder salah screenshot
+![](https://1.bp.blogspot.com/-BD1EI1Qi9Vs/X8CRKcxIzII/AAAAAAAAAqA/OuIkaQN-avEuWEkSQrVp05jqtgtY6C7pgCLcBGAsYHQ/s605/3.png)
+
+4. Lalu ubah hak akses /var/www/ menjadi "chmod -R 755" : 
+> chmod -R 755 /var/www
+
+![](https://1.bp.blogspot.com/-kaRdrwDxN9Y/X8CRK6hTAlI/AAAAAAAAAqE/8vtytcCGqGkqUhNUDtDREc4nFyjuMwmbgCLcBGAsYHQ/s452/4.png)
+
+5. Selanjutnya masuk ke folder yang sudah kita buat tadi dengan Command/Perintah "cd /var/www/namafolder/html_public", contoh : 
+> cd var/www/tpm.com/public_html
+
+![](https://1.bp.blogspot.com/-smlK9F4AtRs/X8CRK0XX4WI/AAAAAAAAAqI/dNek2XHW4WAy_y1EwMEfZ8nX3QCwVUCrACLcBGAsYHQ/s530/5.png)
+
+6. 
+
+![](https://1.bp.blogspot.com/-kaRdrwDxN9Y/X8CRK6hTAlI/AAAAAAAAAqE/8vtytcCGqGkqUhNUDtDREc4nFyjuMwmbgCLcBGAsYHQ/s452/4.png)
