@@ -89,7 +89,7 @@ Untuk index.html itu salah penempatan ya!
 
 ![](https://1.bp.blogspot.com/-EZzAxeQBHx4/X8CoE4SzOuI/AAAAAAAAAsQ/yuzSOkmRiTIg069xq81LU7WdaI5Dgc6_gCLcBGAsYHQ/s542/13.png)
 
-17. Ok kita sudah masuk dan melakukan apa yang seperti saya buat dan meng-savenya, untuk sebelah kiri port 80 didapat dari "ifconfig" tadi enp0s3.
+17. Ok kita sudah masuk dan melakukan apa yang seperti saya buat dan meng-savenya, untuk sebelah kiri port 80 masukkan yang didapat dari "ifconfig" tadi enp0s3.
 ![](https://1.bp.blogspot.com/-eFa4gpqLPeY/X8CrcJLLnhI/AAAAAAAAAuM/zaUQcabP0wYWtSpDFi9VETZ5Tm_LLb7-ACLcBGAsYHQ/s802/tpm%2Bnano.png)
 
 18. Selanjutnya mengcopy file tadi ke file yang berbeda dengan "cp", contoh 
@@ -97,7 +97,14 @@ Untuk index.html itu salah penempatan ya!
 
 ![](https://1.bp.blogspot.com/-f6cLf0IjPp0/X8CoEzufcjI/AAAAAAAAAsY/rBTfN7K2eNEmTqk_c7Pmps24-BSNysxAACLcBGAsYHQ/s643/15.png)
 
-19. 
+19. Setelah mengcopy kita masuk ke file yang kita copy tadi dengan Command/Perintah "nano" : 
+> nano tgrpm.com.conf 
+
+Saat masuk ubah seperti apa yang saya buat dan meng-savenya, untuk sebelah kiri port 80 masukkan yang didapat dari "ifconfig" tadi enp0s8.
+
+![](https://1.bp.blogspot.com/-sDenkU3UoR0/X8CrVZzBZfI/AAAAAAAAAuI/mj0xEUISkVgGwL1lTQhWTKHfsEuAn2JyQCLcBGAsYHQ/s802/tgrpm%2Bnano.png)
+
+20. 
 
 
 
