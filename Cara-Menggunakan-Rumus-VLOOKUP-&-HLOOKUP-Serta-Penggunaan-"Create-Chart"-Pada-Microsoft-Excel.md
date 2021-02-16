@@ -23,7 +23,9 @@ Untuk menghitung gaji pokok gunakan fungsi vlookup di sel D5. Setelah mengisi fo
 * Col_index_num, nomor urut kolom untuk pembacaan tabel yang dimulai dari kolom paling kiri.
 
 Contoh Rumus Penulisan Untuk Sel D5 : 
->=VLOOKUP(B5;B14:E16;2) kemudian copy hingga sel D9
+>=VLOOKUP(B5;B14:E16;2) 
+
+Kemudian Copy Hingga Sel D9
 
 ![](https://1.bp.blogspot.com/-tBIHoGRgyyA/YCpzr4UyOFI/AAAAAAAAAxo/X9V-1ba3Uec6nFQ7EOnsWIoPzhB9IqfigCLcBGAsYHQ/w465-h247/latihan%2B1%2Bno%2B2.png)
 
@@ -32,7 +34,9 @@ Contoh Rumus Penulisan Untuk Sel D5 :
 Untuk menghitung tunjangan gunakan fungsi VLOOKUP di sel E5. Setelah mengisi formula di sel E5, copy formula atau drag hingga sel E9. Seperti gambar di bawah ini :
 
 Contoh Rumus Penulisan Untuk Sel E5 : 
->=VLOOKUP(B5;B14:E16;3) kemudian copy hingga sel E9
+>=VLOOKUP(B5;B14:E16;3) 
+
+Kemudian Copy Hingga Sel E9
 
 ![](https://1.bp.blogspot.com/-ulwb6MX0lm4/YCp7mNB5lZI/AAAAAAAAAyM/NYmQo76cfgAPf3lInuwvv7C8h3ZJww4yACLcBGAsYHQ/w473-h251/latihan%2B1%2Bno%2B3.png)
 
@@ -41,7 +45,9 @@ Contoh Rumus Penulisan Untuk Sel E5 :
 Gunakan fungsi VLOOKUP di sel F5. Setelah mengisi formula di sel F5, copy formula atau drag hingga sel F9. Lihat gambar di bawah ini, untuk hasilnya :
 
 Rumus Penulisan Untuk Sel F5 : 
->=VLOOKUP(B5;B14:E16;4) kemudian copy hingga sel F9
+>=VLOOKUP(B5;B14:E16;4) 
+
+Kemudian Copy Hingga Sel F9
 
 ![](https://1.bp.blogspot.com/-Hvjd_W2bxGQ/YCp7n_FmODI/AAAAAAAAAyU/QvYJ3wYd-4sHc1dzaNZMQyPMiItm0QCkACLcBGAsYHQ/w476-h254/latihan%2B1%2Bno%2B4.1.png)
 
@@ -50,7 +56,8 @@ Rumus Penulisan Untuk Sel F5 :
 Untuk menghitung total gaji gunakan fungsi SUM di sel G5, penulisan rumusnya =SUM(D5:F5). Setelah mengisi formula di sel G5, copy formula atau drag hingga sel G9.
 
 Contoh Rumus Penulisan Untuk Sel G5 : 
->=SUM(D5:F5) atau =D5+E5+F5 kemudian copy hingga sel G9
+>=SUM(D5:F5) atau =D5+E5+F5 
+kemudian copy hingga sel G9
 
 ![](https://1.bp.blogspot.com/-Zf1MwYdSyj0/YCp7oDJ2zlI/AAAAAAAAAyY/oHJ6RTNUR9MrJXFkHTIncgjzcgtZmyslQCLcBGAsYHQ/w481-h256/latihan%2B1%2Bno%2B5.png)
 
@@ -59,7 +66,9 @@ Contoh Rumus Penulisan Untuk Sel G5 :
 Untuk menghitung pajak gunakan fungsi HLOOKUP di sel H5, copy formula atau drag hingga sel H9. Seperti gambar di bawah ini.
 
 Contoh Rumus Penulisan Untuk Sel H5 : 
->=HLOOKUP(B5;G13:I14;2)*D5 kemudian copy hingga sel H9
+>=HLOOKUP(B5;G13:I14;2)*D5 
+
+Kemudian Copy Hingga Sel H9
 
 ![](https://1.bp.blogspot.com/-8wSjunhlHSA/YCp7pGPGf7I/AAAAAAAAAyc/1BRvi9tdmzMecj3OMCHhMGvrhJ4w-u_JgCLcBGAsYHQ/w480-h246/latihan%2B1%2Bno%2B6.png)
 
@@ -68,7 +77,9 @@ Contoh Rumus Penulisan Untuk Sel H5 :
 Gunakan fungi SUM di sel i5 seperti ini =sum(G5-H5), copy formula atau drag hingga sel I9.
 
 Contoh Rumus Penulisan Untuk Sel I5 : 
->=SUM(G5-H5) atau dengan =G5-H5 kemudian copy hingga sel I9 (Ingat Untuk Mengganti Tanda ":" Menjadi "-")
+>=SUM(G5-H5) atau dengan =G5-H5 
+
+Kemudian Copy Hingga Sel I9 (Ingat Untuk Mengganti Tanda ":" Menjadi "-")
 
 ![](https://1.bp.blogspot.com/-eA7NdTy_Cjk/YCp7pvSoHLI/AAAAAAAAAyg/yqpgwvruOWEyS-awyBkiizVNTnNLyYYiACLcBGAsYHQ/w480-h253/latihan%2B1%2Bno%2B7.png)
 
