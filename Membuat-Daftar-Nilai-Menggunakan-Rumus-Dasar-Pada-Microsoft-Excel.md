@@ -13,7 +13,7 @@
 
 **1. Mencari Nilai Tertinggi**
 
-Pada Sel G4, Masukan Rumus 
+Pada Sel G4, Masukan Rumus :
 >=MAX(C4:F4) 
 
 Jika Sudah, Drag Hasilnya Hingga Sel G14.
@@ -22,7 +22,7 @@ Jika Sudah, Drag Hasilnya Hingga Sel G14.
 
 **2. Mencari Nilai Minimum**
 
-Pada Sel H4, Masukan Rumus 
+Pada Sel H4, Masukan Rumus :
 >=MIN(C4:F4) 
 
 Jika Sudah, Drag Hasilnya Hingga Sel H14.
@@ -31,7 +31,7 @@ Jika Sudah, Drag Hasilnya Hingga Sel H14.
 
 **3. Menghitung Keseluruhan Nilai**
 
-Pada Sel I4, Masukan Rumus 
+Pada Sel I4, Masukan Rumus :
 >=SUM(C4:F4) 
 
 Jika Sudah, Drag Hasilnya Hingga Sel I14.
@@ -40,7 +40,7 @@ Jika Sudah, Drag Hasilnya Hingga Sel I14.
 
 **4. Mencari Nilai Rata - Rata**
 
-Pada Sel J4, Masukan Rumus 
+Pada Sel J4, Masukan Rumus :
 >=AVERAGE(C4:F4) 
 
 Jika Sudah, Drag Hasilnya Hingga Sel J14.
@@ -49,7 +49,7 @@ Jika Sudah, Drag Hasilnya Hingga Sel J14.
 
 **5. Menyatakan Keterangan**
 
-Pada Sel K4, Masukan Rumus 
+Pada Sel K4, Masukan Rumus :
 >=IF(I4>300;"LULUS";"GAGAL") 
 
 Jika Sudah, Drag Hasilnya Hingga Sel K14.
