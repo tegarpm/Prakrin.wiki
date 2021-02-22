@@ -28,17 +28,17 @@ Jika Sudah, Drag Hasilnya Hingga Sel K14.
 
 Pada Sel L4, Masukkan Rumus : 
 
->=IF(J4>79;"BAIK";IF(J4>75;"CUKUP";"KURANG"))
+>=IF(J4>79;"BAIK";IF(J4>=70;"CUKUP";"KURANG))
 
 **Logika :**
 
 * Jika Rata - Rata Nilai Siswa Lebih Dari 79, Maka Keterangannya Baik.
-* Jika Rata - Rata Nilai Siswa Lebih Dari 75, Maka Keterangannya Cukup.
-* Jika Rata - Rata Nilai Siswa Kurang Dari 75, Maka Keterangannya Kurang.
+* Jika Rata - Rata Nilai Siswa Lebih Dari 70, Maka Keterangannya Cukup.
+* Jika Rata - Rata Nilai Siswa Kurang Dari 70, Maka Keterangannya Kurang.
 
 Jika Sudah, Drag Hasilnya Hingga Sel L14.
 
-![](https://1.bp.blogspot.com/-G1VZcINnWC8/YC--EMRd3WI/AAAAAAAAA0k/AXINcWmARB4vRrxx_0C_5UQLcwrTxQzJQCLcBGAsYHQ/w666-h192/latihan%2B3%2Bno%2B3.png)
+![](https://1.bp.blogspot.com/-7vLOJYlwaug/YDNjgBGEKvI/AAAAAAAAA1E/QhaYJ4Hj4QEjwgrROGbLIRzzVzRH9-SngCLcBGAsYHQ/w672-h226/keterangan%2Bbaru%2Bif.png)
 
 ### Inilah Hasil Akhirnya
 
