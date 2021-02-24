@@ -48,4 +48,28 @@
 
 ![](https://1.bp.blogspot.com/-NASWTWqSv-0/YDZzt57_T3I/AAAAAAAAA2k/ZZ_8q5NAA5gzGHnAqvFZH7iLnQ_OkuJqwCLcBGAsYHQ/w659-h132/latihan%2B6%2Bno%2B10.png)
 
+4. Mengurutkan Tanggal Dan Waktu : 
+
+* Pilih Sel Yang Menunjukan Tanggal / Waktu (Kolom B).
+
+* Pada Tab Home, Dalam Grup Sort & Filter, Klik "Oldest To Newest" Untuk Melakukan Pengurutan Tanggal Dan Waktu Terlama Ke Tanggal Dan Waktu Terbaru.
+
+* Klik "Newest To Oldest" Untuk Melakukan Pengurutan Tanggal Dan Waktu Terbaru Ke Tanggal Dan Waktu Terlama.
+
+![](https://1.bp.blogspot.com/-CQtRe9z7zR0/YDZzuGuPNxI/AAAAAAAAA2s/gI2AVmlze4EbBUbbUyGHBFM7g5UHRgDRACLcBGAsYHQ/w658-h166/latihan%2B6%2Bno%2B11.png)
+
+![](https://1.bp.blogspot.com/-D626C4mYMR0/YDZzumLRKOI/AAAAAAAAA2w/jWGWg9oUrM86ox3HSGbt5_eercomK2DCgCLcBGAsYHQ/w660-h130/latihan%2B6%2Bno%2B12.png)
+
+![](https://1.bp.blogspot.com/-8jdPmWIzkS4/YDZzuzmfTSI/AAAAAAAAA20/k4x2q2wxqZcU85rnGRcFwB31IaiuWbx4QCLcBGAsYHQ/w660-h132/latihan%2B6%2Bno%2B13.png)
+
+5. Mengurutkan Data Menggunakan Tombol Filter : 
+
+* Selain Dengan Cara Pengurutan Sebelumnya, Jika Menggunakan Auto Filter Atau Mengaktifkan Filter Button Pada Tabel, Selain Itu Bisa Melakukan Pengurutan Data Dengan Cepat Menggunakan Perintah Sort Pada Tombol Filter.
+
+![](https://1.bp.blogspot.com/-3bxFBwI3Jqo/YDZzu8NcZsI/AAAAAAAAA24/awPR655UGEAoNoC9gcOXop6GfKUPI1_fQCLcBGAsYHQ/w596-h352/latihan%2B6%2Bno%2B14.png)
+
+![](https://1.bp.blogspot.com/-NEq989jfcYE/YDZzvUoBOsI/AAAAAAAAA28/7WAomxN1B0gqtubgu2VS3fNf_uZJfOMUACLcBGAsYHQ/w423-h509/latihan%2B6%2Bno%2B15.png)
+
+![](https://1.bp.blogspot.com/-ThnGp1ltCqI/YDZzvvxINnI/AAAAAAAAA3A/DQTMXU5yuuwwZkEO1QzN1vwmQql0uW-iQCLcBGAsYHQ/w608-h279/latihan%2B6%2Bno%2B16.png)
+
 
