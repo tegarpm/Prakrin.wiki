@@ -6,6 +6,5 @@ Facebook : Tegar Putra Mujian
 
 Instagram : @tegarputramujian
 
-LABEL : [Student] [PKL] [Game] [Music] [Anime] 
+LABEL : [Student] [PKL]  
 
-[Game] : Clash of Lords 1 & 2, Clash of Clans, Clash Royale, Free Fire, Crisis Action, Mobile Legends
